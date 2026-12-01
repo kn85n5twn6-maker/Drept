@@ -31,6 +31,8 @@ flowchart TD
 ## Trăsături
 - Fapta rămâne infracțiune.
 - Efect **personal** (in personam): profită doar celui care îndeplinește condițiile, nu și celorlalți participanți.
+  - Contrast în cod (verificat pe surse secundare, 01.12): cauzele **justificative** se extind asupra participanților (art. 18 alin. 2 → in rem); cauzele de **neimputabilitate** NU se extind, cu excepția **cazului fortuit** (art. 23 alin. 2 → in personam).
+  - Testul: motivul ține de FAPTĂ (dreptul o permite / nimeni n-o putea prevedea) → toți; ține de PERSOANĂ (vârstă, constrângere, gest, relație) → doar ea.
 - **Obligatorie**: „nu se pedepsește” — dacă sunt îndeplinite condițiile, judecătorul nu are de ales.
 - Răspunderea civilă rămâne (*din doctrină, de verificat*); măsurile de siguranță se pot lua (*art. 107 alin. 3, din cunoștințele modelului, de verificat*).
 - Procedural: art. 16 alin. 1 lit. h C.pr.pen. → **clasare** (procuror, art. 315) sau **încetarea procesului penal** (instanță) — **nu achitare**. Suspectul/inculpatul poate cere continuarea procesului (*art. 18 C.pr.pen., de verificat*).
