@@ -29,3 +29,4 @@ tags: [jurnal]
 - **Corectat:** exemplul meu din 25.11 cu „condusul zilnic fără permis” (era mai degrabă continuată) → înlocuit cu branșamentul ilegal.
 - **Încă în așteptare:** testul consumare vs epuizare (6 întrebări); verificarea în Obsidian (Mermaid + Spaced Repetition).
 - **Cerut:** poze caiet p. 11 și p. 18+, barem; manual pp. 34–50; restul cuprinsurilor.
+- **Preferință (01.12):** grilele la nivelul caietului de seminar (variante dense, cu eroarea ascunsă într-un detaliu), dar **fără numere de articole sau decizii de memorat**; regula se testează prin logică și scenarii. În explicații, numerele rămân doar ca sursă.
