@@ -22,3 +22,10 @@ tags: [jurnal]
 - **Tipar nou:** bifez variante cu termeni absoluți falși.
 - **Lipsesc:** caiet p. 11 (speța) și p. 18+; manual pp. 34–50 și restul cuprinsului; cuprinsul caietului; eventual barem.
 
+
+## 2026-11-29 → 2026-12-01 — Sesiunile 3–4
+- **Predat:** consumare vs epuizare (+ exemplu complet explicat pas cu pas), cauzele de nepedepsire, amnistie vs grațiere. Note de concept create în `Concepte/` (cu Mermaid + flashcards, de testat în Obsidian).
+- **Test cauze de nepedepsire:** 7/7. **Test amnistie vs grațiere:** 7/7. Ambele date în aceeași zi cu predarea → reverificare a doua zi, fără notițe, înainte de 🟢.
+- **Corectat:** exemplul meu din 25.11 cu „condusul zilnic fără permis” (era mai degrabă continuată) → înlocuit cu branșamentul ilegal.
+- **Încă în așteptare:** testul consumare vs epuizare (6 întrebări); verificarea în Obsidian (Mermaid + Spaced Repetition).
+- **Cerut:** poze caiet p. 11 și p. 18+, barem; manual pp. 34–50; restul cuprinsurilor.
