@@ -30,3 +30,10 @@ tags: [jurnal]
 - **Încă în așteptare:** testul consumare vs epuizare (6 întrebări); verificarea în Obsidian (Mermaid + Spaced Repetition).
 - **Cerut:** poze caiet p. 11 și p. 18+, barem; manual pp. 34–50; restul cuprinsurilor.
 - **Preferință (01.12):** grilele la nivelul caietului de seminar (variante dense, cu eroarea ascunsă într-un detaliu), dar **fără numere de articole sau decizii de memorat**; regula se testează prin logică și scenarii. În explicații, numerele rămân doar ca sursă.
+
+## 2026-12-05 — Sesiunea 5
+- **Civil pornit:** suportul IFR al prof. Sferdian (2017) — harta celor 14 teme; predate M1 T1–T2 (test de 11 grile în așteptare).
+- **Parțial civil:** conform grupului anului — patrimoniul, proprietatea (prerogative, caractere), posesia, proprietatea publică, modalitățile proprietății private = „primele 6 capitole din carte” ≈ Modulul I + II din suport. Primit un test model (25 grile) → analiză în `Civil/Analiză test parțial model.md`.
+- **Plan:** `00 Index/Plan sesiune iarnă 2027.md` (sprint civil până ~18.12, apoi penal, admin, DIP, fiscal).
+- **GitHub:** repo-ul e public; nu l-am putut face privat (setările sunt blocate din sesiune) → de făcut de mână. Suportul de curs și testul model NU sunt urcate.
+- **Corectură de metodă:** la civil, „întotdeauna” nu e semnal de fals (în testul model apare în variante adevărate).
