@@ -37,3 +37,4 @@ tags: [jurnal]
 - **Plan:** `00 Index/Plan sesiune iarnă 2027.md` (sprint civil până ~18.12, apoi penal, admin, DIP, fiscal).
 - **GitHub:** repo-ul e public; nu l-am putut face privat (setările sunt blocate din sesiune) → de făcut de mână. Suportul de curs și testul model NU sunt urcate.
 - **Corectură de metodă:** la civil, „întotdeauna” nu e semnal de fals (în testul model apare în variante adevărate).
+- **Decizie (05.12):** nu merg la parțialul civil; scopul e învățarea pentru sesiune → plan refăcut cu penal și civil alternate.

@@ -11,4 +11,4 @@ materie: Drept civil. Drepturile reale
 - [ ] Testul parțial model: răspunsurile îngroșate sunt cheia oficială sau ale unui coleg?
 - [ ] Testul model, grila 12c (urmărirea și preferința „specifice doar drepturilor reale”): cheia pare să o considere adevărată, deși suportul spune că preferința poate exista și la creanțe cu publicitate. De întrebat la seminar.
 - [ ] Proprietatea periodică apare în testul model, dar în suportul din 2017 e doar menționată → de citit din manual.
-- [ ] Data și forma parțialului civil (nr. de grile, timp, punctaj, pondere în nota finală).
+- [ ] Testul model, grila 4a („proprietarul este singurul care poate exercita dispoziția materială”): cheia pare să o considere falsă, dar suportul spune că „numai proprietarul poate schimba bunul în materialitatea sa, îl poate modifica sau îl poate distruge”. De lămurit (excepție? cheie greșită?).
