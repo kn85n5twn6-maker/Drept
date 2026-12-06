@@ -38,3 +38,8 @@ tags: [jurnal]
 - **GitHub:** repo-ul e public; nu l-am putut face privat (setările sunt blocate din sesiune) → de făcut de mână. Suportul de curs și testul model NU sunt urcate.
 - **Corectură de metodă:** la civil, „întotdeauna” nu e semnal de fals (în testul model apare în variante adevărate).
 - **Decizie (05.12):** nu merg la parțialul civil; scopul e învățarea pentru sesiune → plan refăcut cu penal și civil alternate.
+
+## 2026-12-06 — Sesiunea 6
+- **Diagnostic civil (05.12):** 6/20 → harta golurilor în `Civil/Diagnostic civil 05.12.md`; toate cele 20 de grile explicate.
+- **Manualul Sferdian:** cuprins primit (≈ 1.064 pp.); harta capitolelor + lecturi țintite în `Civil/Harta manual Sferdian.md`. Parțialul = Cap. I–VI.
+- **Explicat la cerere:** a greva un bun; intervertirea precarității.
