@@ -8,3 +8,4 @@ materie: Drept civil. Drepturile reale
 | Data | Temă | Ce am greșit | Regula corectă | Reluat? |
 |---|---|---|---|---|
 | 07.12 | Societatea simplă — aporturile | „Nu știu” la aportul fără înțelegere specială (rezolvat cu indiciu) | Regula: aporturile devin coproprietatea asociaților; excepția: convenție expresă doar de folosință → bunul rămâne al celui care l-a adus (p. 8) | ⬜ |
+| 07.12 | Patrimoniu: sens economic vs juridic | A inversat: „în sens economic e nul” (rezolvat cu indiciu) | În sens economic datoriile NU se scad → averea = doar activul; în sens juridic intră și datoriile → nul/negativ (pp. 2–3) | ⬜ |
