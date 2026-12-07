@@ -348,11 +348,21 @@ c) Colecția Irinei este o universalitate juridică, întrucât bunurile care o 
 - **Fungibilitatea în sens larg** = în patrimoniu, orice element are o valoare în bani, deci orice poate lua locul oricui. O mașină poate fi înlocuită de bani. Ea e **temeiul** subrogației.
 - ⚠️ Fungibilitatea = **aptitudinea** de a fi înlocuit. Subrogația = **procedeul** prin care se face înlocuirea (pp. 14–15).
 
+```mermaid
+flowchart TB
+  S["SUBROGAȚIA REALĂ GENERALĂ (automată)"]
+  U["universală: în tot patrimoniul"]
+  T["cu titlu universal: într-o masă din patrimoniu"]
+  U1["mașina Anei → banii"]
+  T1["bunul propriu al soțului → alt bun propriu"]
+  S --> U
+  S --> T
+  U --> U1
+  T --> T1
 ```
-SUBROGAȚIA REALĂ GENERALĂ (automată)
-├─ universală: în tot patrimoniul         → mașina Anei → banii
-└─ cu titlu universal: într-o masă        → bunul propriu al soțului → alt bun propriu
-```
+🎯 Aceeași înlocuire automată se face fie în tot patrimoniul, fie într-o singură masă din el.
+
+![[Subrogația reală universală - Andrei.svg]]
 Cum se citește schema: aceeași înlocuire automată se poate face fie în tot patrimoniul, fie doar într-o masă din el.
 
 **Exemplul pentru „cu titlu universal" (p. 16).** Soțul vinde apartamentul moștenit, care e bun propriu, nu comun. Cu banii cumpără alt apartament. Noul apartament rămâne **bun propriu**, adică intră în aceeași masă.
@@ -364,6 +374,17 @@ Cum se citește schema: aceeași înlocuire automată se poate face fie în tot 
 **✅ Verificare (răspunzi tu, fără să te uiți înapoi):** Bunica îi donează nepotului 10.000 lei. Are loc o subrogație în patrimoniul bunicii? Dar în al nepotului?
 
 *Răspunsul îl verifici în chat, după ce răspunzi.*
+
+
+### Grilă de examen L8 (dată în chat pe 07.12)
+
+Mara a împrumutat în aprilie de la Radu 100 kg de porumb, pe care trebuie să i le dea înapoi în octombrie. În mai, Mara își vinde scuterul și, cu banii primiți, își cumpără un laptop. Identificați afirmația sau afirmațiile **corecte**:
+
+a) În octombrie, Mara își poate executa obligația dând 100 kg de porumb din altă recoltă decât cea primită de la Radu.
+b) Radu poate cere, prin executor, vânzarea laptopului, deoarece laptopul și scuterul sunt bunuri fungibile în sens strict.
+c) Mara îi poate da lui Radu, fără acordul lui, contravaloarea porumbului în bani, deoarece în patrimoniu toate bunurile sunt fungibile, având o valoare în bani.
+
+*Cheia nu stă aici: o primești în chat, după ce răspunzi.*
 
 ---
 
