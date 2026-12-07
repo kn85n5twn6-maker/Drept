@@ -11,7 +11,7 @@ status: ⚪ de parcurs (refăcut 07.12.2026 după metoda din „00 Index/Metoda 
 1. Faci o lecție pe rând, cam 5 minute fiecare.
 2. Citești **întrebarea de pornire** și ghicești înainte să citești mai departe. Chiar dacă greșești, încercarea ajută la învățare.
 3. Citești povestea, regula și „de ce".
-4. Răspunzi la **verificare** fără să te uiți, abia apoi deschizi răspunsul (căsuța pliată).
+4. Răspunzi la **verificare** fără să te uiți înapoi. Răspunsurile nu sunt în fișier: le verificăm în chat.
 5. Grilele de tip examen sunt la final. Le faci după ce ai trecut prin toate lecțiile.
 
 ```
@@ -33,8 +33,9 @@ L0 cuvinte de bază → L1 ce e patrimoniul → L2 juridic vs economic → L3 po
 - **Creditor** = cel căruia i se datorează. **Debitor** = cel care datorează.
 - **Bun** = un lucru care e obiectul unui drept patrimonial (p. 9: „trecerea lucrului în starea de bun"). O piatră de pe Lună nu e un bun; mașina ta este.
 
-> [!check]- Verificare: Firma „Clătite SRL" datorează 2.000 lei furnizorului de făină. Cine e creditorul și cine e debitorul?
-> Creditor: furnizorul. Debitor: „Clătite SRL", adică persoana juridică, nu asociații ei.
+**✅ Verificare (răspunzi tu, fără să te uiți înapoi):** Firma „Clătite SRL" datorează 2.000 lei furnizorului de făină. Cine e creditorul și cine e debitorul?
+
+*Răspunsul îl verifici în chat, după ce răspunzi.*
 
 ---
 
@@ -69,8 +70,9 @@ Cum se citește: în stânga sunt drepturile, în dreapta datoriile, și toate �
 
 ⚠️ **Capcană:** „patrimoniul cuprinde bunurile care formează obiectul drepturilor" → **fals**. Intră drepturile asupra bunurilor.
 
-> [!check]- Verificare: Explică cu vorbele tale de ce apartamentul bunicii nu „intră" ca lucru în niciun patrimoniu.
-> Pe el există două drepturi (nuda proprietate și uzufructul), care aparțin unor persoane diferite. În fiecare patrimoniu intră valoarea dreptului pe care îl are fiecare, nu apartamentul. Altfel l-am număra de două ori sau l-am pune la o singură persoană, ceea ce ar fi fals.
+**✅ Verificare (răspunzi tu, fără să te uiți înapoi):** Explică cu vorbele tale de ce apartamentul bunicii nu „intră" ca lucru în niciun patrimoniu.
+
+*Răspunsul îl verifici în chat, după ce răspunzi.*
 
 ---
 
@@ -99,8 +101,9 @@ Chiar și atunci, Ion **are** patrimoniu.
 - „în sens economic patrimoniul cuprinde și datoriile" → **fals**
 - „cine are datorii mai mari decât averea nu are patrimoniu" → **fals**
 
-> [!check]- Verificare: Maria are 5.000 lei și datorează 5.000 lei. Cum e patrimoniul ei în sens juridic? Ce avere are în sens economic?
-> În sens juridic, patrimoniul e **nul** (activ = pasiv), dar există. În sens economic, are o avere de 5.000 lei, pentru că datoria nu se scade.
+**✅ Verificare (răspunzi tu, fără să te uiți înapoi):** Maria are 5.000 lei și datorează 5.000 lei. Cum e patrimoniul ei în sens juridic? Ce avere are în sens economic?
+
+*Răspunsul îl verifici în chat, după ce răspunzi.*
 
 ---
 
@@ -120,8 +123,9 @@ Chiar și atunci, Ion **are** patrimoniu.
 
 **De ce.** Patrimoniul e garanția creditorilor. Dacă terenul ar intra în patrimoniul lui Mihai, creditorii lui ar vinde terenul adevăratului proprietar.
 
-> [!check]- Verificare: Ce intră și ce nu intră în patrimoniul lui Mihai?
-> Intră dreptul asupra porumbului cules (fructele, posesor de bună-credință). Nu intră terenul (bunul frugifer), pentru că Mihai nu are niciun drept asupra lui.
+**✅ Verificare (răspunzi tu, fără să te uiți înapoi):** Ce intră și ce nu intră în patrimoniul lui Mihai?
+
+*Răspunsul îl verifici în chat, după ce răspunzi.*
 
 ---
 
@@ -154,8 +158,9 @@ Cum se citește tabelul: fiecare rând e o consecință a ideii „patrimoniul �
 
 ⚠️ **Capcană:** „omul își dobândește patrimoniul prin primul act juridic" → **fals**. Îl are *ipso jure*.
 
-> [!check]- Verificare: Ion moare și are doi copii, care iau fiecare jumătate. Ce fel de transmisiune este? De ce n-a putut Ion să-și vândă patrimoniul cât trăia?
-> Este o transmisiune **cu titlu universal**, pentru că sunt doi moștenitori și fiecare ia o fracțiune. Cât trăia, n-a putut vinde patrimoniul pentru că e inalienabil între vii: ține de persoană și i-ar fi lăsat pe creditori fără debitorul pe care l-au ales.
+**✅ Verificare (răspunzi tu, fără să te uiți înapoi):** Ion moare și are doi copii, care iau fiecare jumătate. Ce fel de transmisiune este? De ce n-a putut Ion să-și vândă patrimoniul cât trăia?
+
+*Răspunsul îl verifici în chat, după ce răspunzi.*
 
 ---
 
@@ -204,8 +209,9 @@ Concluzia autoarei (p. 8): nu există un patrimoniu distinct al societății sim
 - „societatea simplă are patrimoniu propriu" → **fals**
 - „la persoana juridică, patrimoniul e o emanație a personalității" → **nu e riguros exact**; e atribut și condiție de existență
 
-> [!check]- Verificare: În varianta 2, Cristi a adus generatorul lui „doar la folosință". A cui e generatorul? Dar rulota cumpărată din banii comuni?
-> Generatorul rămâne al lui Cristi, pentru că s-a convenit doar folosința comună. Rulota e în coproprietatea celor trei (câte ⅓), pentru că societatea simplă nu e persoană și nu poate fi proprietar.
+**✅ Verificare (răspunzi tu, fără să te uiți înapoi):** În varianta 2, Cristi a adus generatorul lui „doar la folosință". A cui e generatorul? Dar rulota cumpărată din banii comuni?
+
+*Răspunsul îl verifici în chat, după ce răspunzi.*
 
 ---
 
@@ -243,8 +249,9 @@ Cum se citește schema: teoria modernă ia câte un element din fiecare teorie d
 
 Citește întotdeauna despre ce teorie întreabă grila.
 
-> [!check]- Verificare: „Teoria modernă a renunțat la unicitatea patrimoniului." Adevărat sau fals? De ce?
-> **Fals.** Teoria modernă păstrează unicitatea (de la personalistă) și admite doar împărțirea în mase (de la afectațiune).
+**✅ Verificare (răspunzi tu, fără să te uiți înapoi):** „Teoria modernă a renunțat la unicitatea patrimoniului." Adevărat sau fals? De ce?
+
+*Răspunsul îl verifici în chat, după ce răspunzi.*
 
 ---
 
@@ -276,8 +283,9 @@ Cum se citește schema: biblioteca e o **parte** a patrimoniului. Invers nu se p
 
 **De ce.** Biblioteca există pentru că **tu** decizi că acele cărți sunt un întreg. Patrimoniul nu depinde de voința ta: nu îl ai pentru că vrei și nu îl pierzi vânzând tot (p. 13).
 
-> [!check]- Verificare: Răspunde acum la întrebarea de pornire.
-> Biblioteca are 1.700 de cărți. Valoarea celor 300 (banii) a intrat în patrimoniul Elenei, nu în bibliotecă.
+**✅ Verificare (răspunzi tu, fără să te uiți înapoi):** Răspunde acum la întrebarea de pornire.
+
+*Răspunsul îl verifici în chat, după ce răspunzi.*
 
 ---
 
@@ -307,8 +315,9 @@ Cum se citește schema: aceeași înlocuire automată se poate face fie în tot 
 
 ⚠️ **Capcană: donația (p. 16).** Mihai **donează** mașina, deci nu intră nimic în locul ei. Ana **primește** o casă prin donație, deci nu a ieșit nimic în schimb. În ambele cazuri **nu** există subrogație. Așa se explică de ce activul crește sau scade.
 
-> [!check]- Verificare: Bunica îi donează nepotului 10.000 lei. Are loc o subrogație în patrimoniul bunicii? Dar în al nepotului?
-> Nu, în niciunul. La bunică au ieșit bani fără ca ceva să intre în loc. La nepot au intrat bani fără ca ceva să iasă. Subrogația presupune o înlocuire.
+**✅ Verificare (răspunzi tu, fără să te uiți înapoi):** Bunica îi donează nepotului 10.000 lei. Are loc o subrogație în patrimoniul bunicii? Dar în al nepotului?
+
+*Răspunsul îl verifici în chat, după ce răspunzi.*
 
 ---
 
@@ -351,8 +360,9 @@ Cum se citește schema: săgețile arată ce ia locul cui. Ipoteca sare o singur
 1. **O singură dată.** Bunul nou nu mai e înlocuit, la rândul lui, cu titlu particular (*in judiciis singularibus, pretium non succedit loco rei, nec res loco pretii*). Dacă iese din patrimoniu, operează doar subrogația generală.
 2. **Particulara o presupune mereu pe cea generală, nu invers.** Indemnizația ia locul casei față de bancă **și** devine un element obișnuit al patrimoniului lui Dan. Când vinzi un telefon, operează doar subrogația generală.
 
-> [!check]- Verificare: Dan încasează indemnizația și cumpără o mașină. Are banca ipotecă pe mașină?
-> Nu. Subrogația cu titlu particular operează o singură dată. Mașina intră în patrimoniul lui Dan doar prin subrogație generală, deci banca o poate urmări doar ca orice creditor, fără ipotecă.
+**✅ Verificare (răspunzi tu, fără să te uiți înapoi):** Dan încasează indemnizația și cumpără o mașină. Are banca ipotecă pe mașină?
+
+*Răspunsul îl verifici în chat, după ce răspunzi.*
 
 ---
 
@@ -379,8 +389,6 @@ O variantă e adevărată doar dacă **toate** părțile ei sunt adevărate. Pot
 9. Bunica are uzufructul casei nepotului; un camion condus din culpă de un terț distruge casa, iar despăgubirea nu e folosită la refacere: a) uzufructul continuă asupra despăgubirii; b) fără o prevedere expresă, despăgubirea s-ar fi cuvenit nudului proprietar, potrivit principiului *res perit domino*; c) despăgubirea intră în patrimoniul bunicii ca bun propriu, liber de orice drept al nepotului.
 10. Subrogația reală cu titlu particular: a) dacă Radu, care și-a ipotecat cota de ½ dintr-un teren, primește la partaj doar bani, ipoteca se strămută asupra sumelor cuvenite lui; b) dacă cumperi un televizor dintr-un magazin al cărui stoc e ipotecat, îl dobândești grevat de ipotecă dacă știai de ea; c) o presupune întotdeauna și pe cea generală, dar nu și invers.
 
-> [!check]- Cheia (deschide doar după ce ai răspuns)
-> 1 bc · 2 bc · 3 ac · 4 bc · 5 ab · 6 a · 7 a · 8 a · 9 ab · 10 ac
 
 ---
 

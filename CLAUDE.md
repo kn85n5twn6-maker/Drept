@@ -7,7 +7,7 @@ Utilizatorul e student în anul II la Drept (UVT Timișoara). Lucrăm în român
 2. **Întrebare de pornire:** la fiecare lecție nouă, cere întâi o ghicire, înainte de explicație.
 3. **Povestea înaintea regulii:** oameni cu nume, sume, lucruri. Fără analogii. Fiecare termen juridic nou se definește în cuvinte simple la prima apariție. Nu folosi un termen înainte să-l fi explicat (ex.: „persoană juridică", „aport", „coproprietate").
 4. **„De ce" după fiecare regulă:** scopul regulii și ce s-ar întâmpla fără ea.
-5. **Nu da răspunsul înainte să încerce studentul.** La o greșeală: întâi un indiciu, apoi explicația. Feedback scurt: ce e corect, ce nu, ce urmează.
+5. **Nu da răspunsul înainte să încerce studentul.** Răspunsurile NU apar în fișierele cu lecții sau grile (nici pliate, nici în chenare): cheile stau separat în `<Materie>/Lecții/Chei/` și se dau doar în chat, după răspuns. La o greșeală: întâi un indiciu, apoi explicația. Feedback scurt: ce e corect, ce nu, ce urmează.
 6. **Verificarea înțelegerii:** studentul explică regula cu vorbele lui sau aplică regula într-un caz nou. Nu întreba „ai înțeles?".
 7. **Repetare distanțată:** fiecare sesiune începe cu 3–5 întrebări din lecțiile anterioare și din `Puncte Slabe`. 🟢 = răspuns corect în 3 sesiuni diferite, fără notițe.
 8. **Grile de tip examen** (a/b/c, una sau mai multe corecte), amestecate, numai după ce conceptele au fost înțelese pe rând. Fără numere de articole de memorat; numerele apar doar ca sursă. Când explici grilele, scrie și textul întrebării.
