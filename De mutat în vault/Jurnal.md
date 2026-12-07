@@ -43,3 +43,9 @@ tags: [jurnal]
 - **Diagnostic civil (05.12):** 6/20 → harta golurilor în `Civil/Diagnostic civil 05.12.md`; toate cele 20 de grile explicate.
 - **Manualul Sferdian:** cuprins primit (≈ 1.064 pp.); harta capitolelor + lecturi țintite în `Civil/Harta manual Sferdian.md`. Parțialul = Cap. I–VI.
 - **Explicat la cerere:** a greva un bun; intervertirea precarității.
+
+## 2026-12-07 — Sesiunea 7
+- **Manual Sferdian pp. 1–19** citit din poze; lecția din chat a fost prea densă: utilizatorul n-a înțeles tabelul juridic/economic și „societatea nu are patrimoniu propriu”.
+- **Schimbare de metodă** (la cererea utilizatorului, după cercetare): `00 Index/Metoda de învățare.md` + `CLAUDE.md` (protocol de tutore). O idee pe mesaj, ghicire înainte, poveste → regulă → de ce → verificare, indiciu înainte de răspuns, repetare distanțată (🟢 = corect în 3 sesiuni).
+- **Capitolul refăcut** în 10 micro-lecții: `Civil/Lecții/Cap. I Patrimoniul - micro-lecții (manual pp. 1-19).md` (cu grilele amestecate + cheie pliată la final).
+- **În chat:** parcurgem micro-lecțiile pe rând, începând cu L5 (societatea simplă), apoi L0→L9.

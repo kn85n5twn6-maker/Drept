@@ -1,0 +1,400 @@
+---
+tags: [civil, lectie, flashcards]
+materie: Drept civil. Drepturile reale principale
+sursa: I. Sferdian, manualul „Drept civil. Drepturile reale principale", Cap. I, pp. 1–19 (poze 07.12.2026)
+status: ⚪ de parcurs (refăcut 07.12.2026 după metoda din „00 Index/Metoda de învățare")
+---
+
+# Cap. I · Patrimoniul — 10 micro-lecții
+
+**Cum folosești fișierul:**
+1. Faci o lecție pe rând, cam 5 minute fiecare.
+2. Citești **întrebarea de pornire** și ghicești înainte să citești mai departe. Chiar dacă greșești, încercarea ajută la învățare.
+3. Citești povestea, regula și „de ce".
+4. Răspunzi la **verificare** fără să te uiți, abia apoi deschizi răspunsul (căsuța pliată).
+5. Grilele de tip examen sunt la final. Le faci după ce ai trecut prin toate lecțiile.
+
+```
+L0 cuvinte de bază → L1 ce e patrimoniul → L2 juridic vs economic → L3 posesorul
+→ L4 teoria personalistă → L5 cine are patrimoniu → L6 afectațiune + teoria modernă
+→ L7 universalitate juridică vs de fapt → L8 fungibilitate + subrogația generală
+→ L9 subrogația cu titlu particular → GRILE amestecate
+```
+
+---
+
+## L0 · Cuvintele de care ai nevoie
+- **Persoană** (în drept) = cine poate avea drepturi și datorii. Sunt două feluri:
+  - **persoana fizică**: omul;
+  - **persoana juridică**: o organizație pe care legea o tratează ca pe un om separat. Exemple: un SRL, o asociație, o universitate, statul. Un SRL poate avea o mașină a lui și datorii ale lui, separate de ale asociaților.
+- **Drept patrimonial** = un drept care se poate evalua în bani. Exemple: proprietatea asupra unei mașini, dreptul de a primi înapoi 500 lei împrumutați.
+- **Drept nepatrimonial** = un drept care nu are preț: numele, onoarea.
+- **Activ** = drepturile pe care le ai. **Pasiv** = datoriile tale.
+- **Creditor** = cel căruia i se datorează. **Debitor** = cel care datorează.
+- **Bun** = un lucru care e obiectul unui drept patrimonial (p. 9: „trecerea lucrului în starea de bun"). O piatră de pe Lună nu e un bun; mașina ta este.
+
+> [!check]- Verificare: Firma „Clătite SRL" datorează 2.000 lei furnizorului de făină. Cine e creditorul și cine e debitorul?
+> Creditor: furnizorul. Debitor: „Clătite SRL", adică persoana juridică, nu asociații ei.
+
+---
+
+## L1 · Ce este patrimoniul (pp. 2–5)
+
+> [!question] Ghicește întâi
+> Ana are un laptop și datorează 4.000 lei băncii. Datoria face parte din patrimoniul Anei?
+
+**Povestea.** Ana (cifre inventate):
+- are un laptop de 3.000 lei;
+- are de primit 500 lei de la un coleg;
+- datorează 4.000 lei băncii.
+
+Toate trei sunt în patrimoniul ei:
+```
+PATRIMONIUL ANEI
+ACTIV (ce are)                          PASIV (ce datorează)
+• proprietatea pe laptop: 3.000 lei     • datoria la bancă: 4.000 lei
+• creanța față de coleg: 500 lei
+```
+Cum se citește: în stânga sunt drepturile, în dreapta datoriile, și toate împreună formează un singur întreg.
+
+**Regula.** Art. 31 alin. (1) C. civ. (citat la p. 2): orice persoană are un patrimoniu „care include toate drepturile și datoriile ce pot fi evaluate în bani". Definiția autoarei (p. 5): *totalitatea drepturilor și obligațiilor cu valoare economică ce aparțin unei persoane.*
+
+**Intră drepturile, nu lucrurile (p. 3).**
+- Bunica îi donează nepotului apartamentul, dar își păstrează uzufructul, adică dreptul de a locui în el sau de a-l închiria și a lua chiria.
+- Pe același apartament stau acum două drepturi diferite, ale unor oameni diferiți.
+- În patrimoniul nepotului intră valoarea **nudei proprietăți**. În al bunicii intră valoarea **uzufructului**.
+- Dacă am pune apartamentul ca lucru, ar apărea de două ori, fie la amândoi, fie la unul singur. Ambele variante ar fi false (p. 3).
+
+**De ce.** Ca să poți aduna lucruri foarte diferite (un laptop, o datorie, un drept de uzufruct) într-un singur întreg, le privești doar prin valoarea lor în bani. Autoarea spune că patrimoniul e o „expresie contabilă" (p. 5). Drepturile nepatrimoniale (numele) nu intră, pentru că nu au preț.
+
+⚠️ **Capcană:** „patrimoniul cuprinde bunurile care formează obiectul drepturilor" → **fals**. Intră drepturile asupra bunurilor.
+
+> [!check]- Verificare: Explică cu vorbele tale de ce apartamentul bunicii nu „intră" ca lucru în niciun patrimoniu.
+> Pe el există două drepturi (nuda proprietate și uzufructul), care aparțin unor persoane diferite. În fiecare patrimoniu intră valoarea dreptului pe care îl are fiecare, nu apartamentul. Altfel l-am număra de două ori sau l-am pune la o singură persoană, ceea ce ar fi fals.
+
+---
+
+## L2 · Sensul juridic vs sensul economic (pp. 2–3)
+
+> [!question] Ghicește întâi
+> Ion are un apartament de 100.000 € și datorează 120.000 €. Are Ion un patrimoniu?
+
+**Povestea.** Există două feluri de a privi situația lui Ion:
+- **economistul** întreabă „ce are Ion?" și răspunde: o avere de 100.000 €. Datoriile nu se scad.
+- **juristul** întreabă „ce drepturi și ce datorii are Ion?" și răspunde: activ 100.000, pasiv 120.000, deci un patrimoniu **negativ**.
+
+**Diferența 1 (p. 2): datoriile.** În sens juridic intră și datoriile. De aceea patrimoniul poate fi:
+- **nul**, când datoriile sunt egale cu activul;
+- **negativ**, când datoriile sunt mai mari.
+
+Chiar și atunci, Ion **are** patrimoniu.
+
+**Diferența 2 (p. 3): bunurile viitoare.** Sensul economic e o fotografie a zilei de azi. Sensul juridic cuprinde și ce vei dobândi mai târziu, iar autoarea spune că bunurile viitoare sunt o „componentă esențială".
+- *Exemplu:* azi, Ion datorează 120.000 €. Peste doi ani moștenește o casă.
+- Casa intră automat în patrimoniul lui, iar creditorul o poate urmări pentru datoria de azi. Nota de la p. 2: datornicul răspunde cu bunurile „prezente și viitoare".
+
+**De ce.** Altfel oricine ar scăpa de datorii spunând „azi n-am nimic".
+
+⚠️ **Capcane:**
+- „în sens economic patrimoniul cuprinde și datoriile" → **fals**
+- „cine are datorii mai mari decât averea nu are patrimoniu" → **fals**
+
+> [!check]- Verificare: Maria are 5.000 lei și datorează 5.000 lei. Cum e patrimoniul ei în sens juridic? Ce avere are în sens economic?
+> În sens juridic, patrimoniul e **nul** (activ = pasiv), dar există. În sens economic, are o avere de 5.000 lei, pentru că datoria nu se scade.
+
+---
+
+## L3 · Ce NU intră: simpla stăpânire (p. 4)
+
+> [!question] Ghicește întâi
+> Mihai folosește de doi ani un teren pe care îl crede al lui, dar nu e. Terenul e în patrimoniul lui Mihai?
+
+**Povestea.**
+- Mihai a cumpărat un teren de la Vasile. Vasile nu era proprietar, iar Mihai nu știa asta. Mihai e deci **posesor de bună-credință**: stăpânește terenul și crede sincer că e al lui.
+- Mihai a cules porumbul de pe teren doi ani.
+
+**Regula (p. 4):**
+- **Terenul NU** e în patrimoniul lui Mihai. El nu are dreptul de proprietate, iar stăpânirea fără drept nu intră în patrimoniu.
+- **Porumbul DA.** Fructele culese de posesorul de bună-credință îi aparțin, deci dreptul asupra lor intră în patrimoniul lui.
+- „Bunul frugifer", adică cel care produce fructele (terenul), nu intră.
+
+**De ce.** Patrimoniul e garanția creditorilor. Dacă terenul ar intra în patrimoniul lui Mihai, creditorii lui ar vinde terenul adevăratului proprietar.
+
+> [!check]- Verificare: Ce intră și ce nu intră în patrimoniul lui Mihai?
+> Intră dreptul asupra porumbului cules (fructele, posesor de bună-credință). Nu intră terenul (bunul frugifer), pentru că Mihai nu are niciun drept asupra lui.
+
+---
+
+## L4 · Teoria personalistă: patrimoniul e legat de persoană (pp. 5–11)
+
+> [!question] Ghicește întâi
+> Ion datorează mult. Poate să-și „vândă" întregul patrimoniu, cu tot cu datorii, unui prieten falit, ca să scape de creditori?
+
+**Povestea.** Dacă Ion ar putea face asta, creditorii lui s-ar trezi cu un debitor falit pe care nu l-au ales. De aceea răspunsul este **nu**.
+
+**Regula.** Teoria **personalistă** (Aubry și Rau, după juristul german Zachariae) spune că patrimoniul e o **emanație a personalității** (p. 5). Nu îl dobândești: îl ai automat (*ipso jure*), pentru că ești persoană. Îl poți mări sau micșora, dar îl pierzi doar dacă încetezi să fii persoană. De aici vin 4 consecințe:
+
+| Consecința | Exemplu |
+|---|---|
+| a) numai persoanele au patrimoniu | nu există „o grămadă de bunuri fără stăpân" cu patrimoniu propriu |
+| b) orice persoană are patrimoniu | și un nou-născut |
+| c) o persoană are un singur patrimoniu | persoana e unică, deci și patrimoniul |
+| d) patrimoniul e inalienabil (nu se poate înstrăina) între vii | Ion poate vinde mașina, casa, chiar tot ce are, una câte una, dar nu „patrimoniul" |
+
+Cum se citește tabelul: fiecare rând e o consecință a ideii „patrimoniul ține de persoană".
+
+**La moarte se transmite (p. 11):**
+- **universal**, când un singur moștenitor ia tot patrimoniul;
+- **cu titlu universal**, când doi sau mai mulți moștenitori iau fiecare o fracțiune (½, ⅓...).
+
+**Critica (p. 7).**
+- Teoria confundă patrimoniul cu **capacitatea de folosință**, adică aptitudinea de a avea drepturi și obligații.
+- *Exemplu:* un nou-născut are capacitate de folosință, adică **poate** fi proprietar. Aceea e aptitudinea. Patrimoniul lui e **ce are efectiv**.
+- Autoarea, după V. Stoica: capacitatea e mijlocul prin care se formează patrimoniul, iar patrimoniul e rezultatul.
+
+⚠️ **Capcană:** „omul își dobândește patrimoniul prin primul act juridic" → **fals**. Îl are *ipso jure*.
+
+> [!check]- Verificare: Ion moare și are doi copii, care iau fiecare jumătate. Ce fel de transmisiune este? De ce n-a putut Ion să-și vândă patrimoniul cât trăia?
+> Este o transmisiune **cu titlu universal**, pentru că sunt doi moștenitori și fiecare ia o fracțiune. Cât trăia, n-a putut vinde patrimoniul pentru că e inalienabil între vii: ține de persoană și i-ar fi lăsat pe creditori fără debitorul pe care l-au ales.
+
+---
+
+## L5 · Cine are patrimoniu? Nuanțele (pp. 7–9)
+
+> [!question] Ghicește întâi
+> Trei prieteni semnează un contract prin care se asociază să vândă clătite. Cu banii lor cumpără o rulotă. A cui e rulota?
+
+**Povestea, varianta 1: înființează un SRL.**
+- SRL-ul e o **persoană juridică**, deci are patrimoniul lui.
+- Fiecare aduce 10.000 lei. Banii care trec în SRL se numesc **aport**.
+- SRL-ul cumpără rulota, iar rulota intră în **patrimoniul SRL-ului**.
+- Ana, Bogdan și Cristi au în patrimoniile lor doar **părțile sociale**, adică drepturile de asociat.
+
+**Povestea, varianta 2: semnează doar un contract de societate, fără să înființeze o firmă.** Aceasta e o **societate simplă**.
+- Legea nu îi dă personalitate juridică (p. 8), așa că ea **nu e o persoană**, ci doar o înțelegere între trei oameni.
+- Cum numai persoanele au patrimoniu, „societatea" nu are unul.
+- Art. 1883 C. civ. (citat la p. 8): aporturile devin **coproprietatea asociaților**. Rulota e a celor trei, fiecare cu ⅓.
+- **Excepția:** dacă au convenit expres că un bun trece doar în **folosința** comună, el rămâne al celui care l-a adus. Exemplu: generatorul lui Cristi.
+
+```
+VARIANTA 1: SRL (persoană)           VARIANTA 2: SOCIETATE SIMPLĂ (doar contract)
+patrimoniul SRL-ului:                patrimoniul Anei:    ⅓ din rulotă
+  rulota, datoriile firmei           patrimoniul lui Bogdan: ⅓ din rulotă
+patrimoniile asociaților:            patrimoniul lui Cristi: ⅓ din rulotă
+  părțile sociale                    (NU există un al 4-lea patrimoniu)
+```
+Cum se citește schema: în stânga sunt **4** patrimonii (al SRL-ului și cele 3 ale asociaților). În dreapta sunt doar **3**.
+
+Concluzia autoarei (p. 8): nu există un patrimoniu distinct al societății simple. Cota fiecăruia formează o **masă de afectațiune** (o parte din patrimoniu destinată unui scop, aici afacerii) **în patrimoniul fiecărui asociat**.
+
+**De ce contează.** Să zicem că Bogdan are o datorie personală:
+- în varianta 2, creditorul lui poate urmări cota lui Bogdan din rulotă;
+- în varianta 1, nu poate lua rulota, pentru că e a SRL-ului.
+
+**Întreprinderea familială (p. 8–9).** E același lucru: o familie care ține o pensiune ca întreprindere familială nu creează o persoană nouă. Bunurile sunt proprietatea comună a membrilor. „Patrimoniul de afectațiune" al întreprinderii e unic doar **fictiv**; de fapt e suma maselor de afectațiune ale fiecărui membru.
+
+**Persoana juridică (p. 9).**
+- La persoana juridică, patrimoniul e o **condiție de existență**: fără patrimoniu, ea nu ia naștere. Așadar patrimoniul vine *înaintea* personalității.
+- De aceea autoarea spune că nu e riguros exact să-l numim „emanație" (ceva ce decurge din personalitate). La persoana juridică, patrimoniul e un **atribut** al personalității.
+- Mai există, totuși, persoane juridice **fără bunuri proprii**, de exemplu grupurile de interes economic fără capital social (p. 8).
+
+**Patrimoniul gol (p. 9).** Unii autori admit un patrimoniu **vid**, de exemplu la naștere, pentru că patrimoniul cuprinde și ce vei avea. Ideea nu e unanim acceptată: orice om are măcar haine.
+
+⚠️ **Capcane:**
+- „societatea simplă are patrimoniu propriu" → **fals**
+- „la persoana juridică, patrimoniul e o emanație a personalității" → **nu e riguros exact**; e atribut și condiție de existență
+
+> [!check]- Verificare: În varianta 2, Cristi a adus generatorul lui „doar la folosință". A cui e generatorul? Dar rulota cumpărată din banii comuni?
+> Generatorul rămâne al lui Cristi, pentru că s-a convenit doar folosința comună. Rulota e în coproprietatea celor trei (câte ⅓), pentru că societatea simplă nu e persoană și nu poate fi proprietar.
+
+---
+
+## L6 · Teoria afectațiunii și teoria modernă (pp. 11, 19)
+
+> [!question] Ghicește întâi
+> Ion are un PFA de instalator. Are două patrimonii: unul personal și unul de instalator?
+
+**Povestea.** Ion are o casă și o mașină personală. Mai are sculele, duba și contractele cu clienții. Le ține separat, pentru afacere.
+
+**Teoria afectațiunii** (susținută de juriștii germani, p. 11): patrimoniul e definit de **scop**, nu de persoană. Consecințele ei:
+- poți avea, pe lângă patrimoniul general, **mai multe patrimonii** cu scopuri diferite;
+- acestea se pot transmite **între vii**, **cu titlu universal**, adică cu activ și pasiv deodată;
+- poți crea o **fundație**, detașând o masă de bunuri prin donații sau legate.
+
+**Teoria modernă** e o **sinteză** a celor două (p. 11):
+- de la teoria personalistă păstrează **unicitatea**: Ion are **un singur** patrimoniu;
+- de la teoria afectațiunii păstrează ideea că patrimoniul se poate **împărți în mase** cu scopuri și reguli diferite. Așadar sculele și duba pot fi o masă profesională **în interiorul** patrimoniului unic al lui Ion.
+
+Formula manualului: **„unic, dar nu unitar"**. Formula suportului de curs: „unic, dar nu indivizibil". Înseamnă același lucru.
+
+```
+PERSONALISTĂ                AFECTAȚIUNE
+unic, legat de persoană     mai multe patrimonii, după scop
+          \                  /
+       TEORIA MODERNĂ: UN patrimoniu, împărțit în MASE
+```
+Cum se citește schema: teoria modernă ia câte un element din fiecare teorie de sus.
+
+**De ce.** Economia are nevoie ca un om să poată separa banii afacerii de cei personali (p. 19). Totuși, el rămâne o singură persoană, cu un singur patrimoniu.
+
+⚠️ **Capcană (schimbarea teoriei):** „patrimoniul se poate transmite între vii, cu titlu universal":
+- la teoria **personalistă** → **fals**;
+- la teoria **afectațiunii** → **adevărat**.
+
+Citește întotdeauna despre ce teorie întreabă grila.
+
+> [!check]- Verificare: „Teoria modernă a renunțat la unicitatea patrimoniului." Adevărat sau fals? De ce?
+> **Fals.** Teoria modernă păstrează unicitatea (de la personalistă) și admite doar împărțirea în mase (de la afectațiune).
+
+---
+
+## L7 · Universalitatea juridică vs universalitatea de fapt (pp. 12–13)
+
+> [!question] Ghicește întâi
+> Elena are o bibliotecă de 2.000 de cărți. Vinde 300. Câte cărți are biblioteca acum? Unde „s-a dus" valoarea celor 300?
+
+**Două feluri de „întreg":**
+- **Universalitatea juridică.** Patrimoniul e un astfel de întreg. Are 4 trăsături (p. 12):
+  1. are activ **și** pasiv;
+  2. există **prin lege**;
+  3. elementele lui sunt fungibile (vezi L8);
+  4. rămâne același chiar dacă elementele se schimbă.
+- **Universalitatea de fapt.** Art. 541 C. civ. (p. 12): bunurile aceleiași persoane, cu o destinație comună stabilită **prin voința ei** sau prin lege. Are **doar activ**. Bunurile pot fi vândute separat sau împreună.
+
+**Cele 3 exemple ale autoarei (p. 12):**
+- **Biblioteca.** Elena vinde 300 de cărți, iar biblioteca scade la 1.700. La nivelul bibliotecii nu se „pune nimic în loc". Banii intră în **patrimoniul** Elenei, nu în bibliotecă (p. 13).
+- **Turma.** 20 de oi mor și se nasc 30 de miei, așa că turma continuă. Explicația e biologia (se menține **pe cale naturală**), nu vreun mecanism juridic.
+- **Fondul de comerț** (mărfurile, utilajele și clientela unui magazin). Magazinul vinde televizoare și cumpără altele. Înlocuirea se face la nivelul **patrimoniului comerciantului**, nu al fondului.
+
+```
+PATRIMONIUL (universalitate JURIDICĂ: activ + pasiv, prin LEGE)
+├─ ACTIV: apartamentul, 500 lei de primit,
+│         BIBLIOTECA (universalitate DE FAPT: doar activ, prin VOINȚA ta)
+└─ PASIV: creditul bancar
+```
+Cum se citește schema: biblioteca e o **parte** a patrimoniului. Invers nu se poate: o universalitate juridică nu intră niciodată într-una de fapt (p. 13).
+
+**De ce.** Biblioteca există pentru că **tu** decizi că acele cărți sunt un întreg. Patrimoniul nu depinde de voința ta: nu îl ai pentru că vrei și nu îl pierzi vânzând tot (p. 13).
+
+> [!check]- Verificare: Răspunde acum la întrebarea de pornire.
+> Biblioteca are 1.700 de cărți. Valoarea celor 300 (banii) a intrat în patrimoniul Elenei, nu în bibliotecă.
+
+---
+
+## L8 · Fungibilitatea și subrogația reală generală (pp. 13–16)
+
+> [!question] Ghicește întâi
+> Ana datorează 50.000 lei. Își vinde mașina cu 30.000 lei. Mai poate creditorul să se îndrepte spre ceva?
+
+**Povestea.** Mașina a ieșit din patrimoniu, dar au intrat **banii**. Banii **iau locul** mașinii, așa că creditorul poate urmări banii.
+
+**Regulile:**
+- **Subrogația reală** = un bun ia locul altuia și preia „rolul" lui juridic (p. 15).
+- **Fungibilitatea în sens strict** = bunuri de același fel, care se pot înlocui unele cu altele când plătești o datorie. Împrumuți 10 kg de făină și dai înapoi alte 10 kg.
+- **Fungibilitatea în sens larg** = în patrimoniu, orice element are o valoare în bani, deci orice poate lua locul oricui. O mașină poate fi înlocuită de bani. Ea e **temeiul** subrogației.
+- ⚠️ Fungibilitatea = **aptitudinea** de a fi înlocuit. Subrogația = **procedeul** prin care se face înlocuirea (pp. 14–15).
+
+```
+SUBROGAȚIA REALĂ GENERALĂ (automată)
+├─ universală: în tot patrimoniul         → mașina Anei → banii
+└─ cu titlu universal: într-o masă        → bunul propriu al soțului → alt bun propriu
+```
+Cum se citește schema: aceeași înlocuire automată se poate face fie în tot patrimoniul, fie doar într-o masă din el.
+
+**Exemplul pentru „cu titlu universal" (p. 16).** Soțul vinde apartamentul moștenit, care e bun propriu, nu comun. Cu banii cumpără alt apartament. Noul apartament rămâne **bun propriu**, adică intră în aceeași masă.
+
+**De ce (p. 16).** Fără subrogație, la fiecare vânzare ar dispărea garanția creditorilor, iar patrimoniul n-ar mai putea fi „garanția comună a creditorilor".
+
+⚠️ **Capcană: donația (p. 16).** Mihai **donează** mașina, deci nu intră nimic în locul ei. Ana **primește** o casă prin donație, deci nu a ieșit nimic în schimb. În ambele cazuri **nu** există subrogație. Așa se explică de ce activul crește sau scade.
+
+> [!check]- Verificare: Bunica îi donează nepotului 10.000 lei. Are loc o subrogație în patrimoniul bunicii? Dar în al nepotului?
+> Nu, în niciunul. La bunică au ieșit bani fără ca ceva să intre în loc. La nepot au intrat bani fără ca ceva să iasă. Subrogația presupune o înlocuire.
+
+---
+
+## L9 · Subrogația cu titlu particular (pp. 17–19)
+
+> [!question] Ghicește întâi
+> Casa lui Dan e ipotecată la bancă (adică banca se poate plăti din ea dacă Dan nu achită creditul). Casa arde. Banca a pierdut garanția?
+
+**Ce e o ipotecă, pe scurt.** E un drept al băncii asupra unui bun al debitorului. Dacă debitorul nu plătește, banca vinde bunul și se plătește **înaintea** altor creditori.
+
+**Regula.** Spre deosebire de subrogația generală, aceasta nu e automată. Funcționează **doar unde legea o prevede expres**, caz cu caz. Legiuitorul a făcut-o regulă la garanțiile reale (p. 17). Cazurile din manual:
+
+1. **Bunul pierit sau deteriorat (p. 17).** Casa lui Dan arde. Indemnizația de asigurare merge întâi la băncile cu ipotecă, după rang (A, apoi B), iar restul la Dan.
+   - La fel cu: despăgubirea plătită de vinovat, banii din expropriere, despăgubirile pentru îngrădiri legale ale proprietății.
+   - *De ce:* altfel ipoteca ar dispărea odată cu casa.
+   - ⚠️ Autoarea o numește **derogare de la dreptul de urmărire**. În mod normal, ipoteca urmărește casa oriunde ar ajunge; aici casa nu mai există, așa că garanția trece pe bani.
+2. **Extinderea ipotecii (pp. 17–18).**
+   - Banca are ipotecă pe teren, iar Ion construiește o casă pe el: ipoteca se extinde și asupra casei (accesiune).
+   - Nepotul ipotechează nuda proprietate, iar uzufructul bunicii se stinge: ipoteca se întinde pe proprietatea deplină.
+   - *Nuanța autoarei:* e discutabil că aici e o subrogație, pentru că bunul nu dispare, ci se întregește. Ea îl tratează totuși ca subrogație.
+3. **Uzufructul (p. 18).** Regula de bază:
+   - distrugerea **totală**, dintr-un caz fortuit, stinge uzufructul;
+   - distrugerea **parțială** îl lasă să continue pe ce a rămas.
+
+   Dar dacă există o despăgubire plătită de un vinovat sau o indemnizație de asigurare, nefolosită la reparare, uzufructul **continuă asupra banilor**.
+   - *Exemplu:* un camion distruge casa nepotului, pe care bunica are uzufruct. Uzufructul bunicii continuă asupra despăgubirii.
+   - Fără acest text, banii ar fi ai nudului proprietar (*res perit domino*: paguba și ce o înlocuiește țin de proprietar).
+4. **Ipoteca pe o cotă + partaj (p. 18).** Radu își ipotechează jumătatea din teren. La împărțire:
+   - dacă primește o parte în natură, ipoteca trece pe ea, în limita valorii cotei;
+   - dacă primește doar bani, ipoteca trece pe sumele cuvenite lui.
+5. **Cumpărarea de la magazin (p. 19).** Magazinul și-a ipotecat stocul de televizoare. Tu cumperi un televizor **liber de ipotecă**, chiar dacă știai de ea, iar ipoteca trece pe preț.
+   - *De ce:* altfel nimeni n-ar mai cumpăra nimic din magazine.
+
+**Cele 2 reguli finale (p. 19):**
+```
+casa ipotecată ──arde──► indemnizația ──Dan cumpără──► mașina
+                         ipoteca TRECE aici            ipoteca NU mai trece
+```
+Cum se citește schema: săgețile arată ce ia locul cui. Ipoteca sare o singură dată.
+1. **O singură dată.** Bunul nou nu mai e înlocuit, la rândul lui, cu titlu particular (*in judiciis singularibus, pretium non succedit loco rei, nec res loco pretii*). Dacă iese din patrimoniu, operează doar subrogația generală.
+2. **Particulara o presupune mereu pe cea generală, nu invers.** Indemnizația ia locul casei față de bancă **și** devine un element obișnuit al patrimoniului lui Dan. Când vinzi un telefon, operează doar subrogația generală.
+
+> [!check]- Verificare: Dan încasează indemnizația și cumpără o mașină. Are banca ipotecă pe mașină?
+> Nu. Subrogația cu titlu particular operează o singură dată. Mașina intră în patrimoniul lui Dan doar prin subrogație generală, deci banca o poate urmări doar ca orice creditor, fără ipotecă.
+
+---
+
+## Ce poți sări din pp. 1–19
+- dreptul roman (pp. 1–2);
+- istoria Zachariae / Aubry & Rau și notele de subsol (p. 6);
+- detaliile opiniilor franceze (pp. 3–4): reții doar că sunt respinse;
+- textele cu literă mică: proprietatea asupra patrimoniului (p. 10), fungibilitatea convențională (p. 14), fundamentul subrogației (pp. 15–16), superficia (p. 18, o facem la superficie).
+
+---
+
+## Grile amestecate de tip examen (după toate lecțiile)
+O variantă e adevărată doar dacă **toate** părțile ei sunt adevărate. Pot fi corecte una, două sau trei variante.
+
+1. Andrei a cumpărat o livadă de la cineva care nu era proprietar, fără să știe asta, și a cules fructele doi ani. Potrivit autoarei:
+ a) livada face parte din patrimoniul lui Andrei, pentru că o stăpânește efectiv; b) dreptul asupra fructelor culese face parte din patrimoniul lui Andrei; c) livada, ca bun frugifer, nu este element de activ al patrimoniului lui Andrei.
+2. Teoria personalistă: a) susține că omul își dobândește patrimoniul prin primul act juridic pe care îl încheie; b) a fost criticată pentru că asimilează persoana cu personalitatea juridică, adică cu capacitatea de folosință; c) admite transmiterea patrimoniului prin moarte: universală, când îl dobândește un singur moștenitor, și cu titlu universal, când doi sau mai mulți moștenitori dobândesc fracțiuni.
+3. În cazul persoanelor juridice: a) patrimoniul este o condiție de existență; b) este riguros exact să spunem că patrimoniul este o emanație a personalității; c) pot exista persoane juridice lipsite de bunuri proprii.
+4. Societatea simplă (fără personalitate juridică) și întreprinderea familială: a) au fiecare un patrimoniu propriu, distinct de al membrilor; b) la societatea simplă, aporturile devin, de regulă, coproprietatea asociaților; c) la întreprinderea familială, patrimoniul de afectațiune e doar fictiv unic.
+5. Elena are o bibliotecă de 2.000 de volume, vinde separat 300 și cumpără cu banii o mașină: a) biblioteca se micșorează, pentru că la nivelul ei nu operează subrogația reală; b) banii, apoi mașina, iau locul cărților la nivelul patrimoniului Elenei; c) mașina intră în universalitatea de fapt „bibliotecă".
+6. Universalitatea de fapt: a) se poate menține întreagă pe cale naturală, ca o turmă care se reproduce; b) poate cuprinde ca element o universalitate juridică; c) poate fi un fond de comerț, ale cărui elemente se înlocuiesc la nivelul fondului însuși, nu al patrimoniului.
+7. Fungibilitatea și subrogația: a) fungibilitatea în sens larg e aptitudinea bunurilor de a se înlocui, iar subrogația reală universală e procedeul de înlocuire; b) fungibilitatea în sens larg depinde de voința părților; c) când Mihai își donează mașina, în patrimoniul lui operează subrogația reală universală.
+8. Casa ipotecată a lui Dan e expropriată pentru o autostradă: a) despăgubirea pentru expropriere e afectată plății creanțelor ipotecare, după rang; b) soluția e o aplicare a dreptului de urmărire conferit de ipotecă; c) dacă Dan ar cumpăra cu despăgubirea un teren, ipoteca s-ar strămuta automat asupra terenului.
+9. Bunica are uzufructul casei nepotului; un camion condus din culpă de un terț distruge casa, iar despăgubirea nu e folosită la refacere: a) uzufructul continuă asupra despăgubirii; b) fără o prevedere expresă, despăgubirea s-ar fi cuvenit nudului proprietar, potrivit principiului *res perit domino*; c) despăgubirea intră în patrimoniul bunicii ca bun propriu, liber de orice drept al nepotului.
+10. Subrogația reală cu titlu particular: a) dacă Radu, care și-a ipotecat cota de ½ dintr-un teren, primește la partaj doar bani, ipoteca se strămută asupra sumelor cuvenite lui; b) dacă cumperi un televizor dintr-un magazin al cărui stoc e ipotecat, îl dobândești grevat de ipotecă dacă știai de ea; c) o presupune întotdeauna și pe cea generală, dar nu și invers.
+
+> [!check]- Cheia (deschide doar după ce ai răspuns)
+> 1 bc · 2 bc · 3 ac · 4 bc · 5 ab · 6 a · 7 a · 8 a · 9 ab · 10 ac
+
+---
+
+## Flashcards
+Ce intră în patrimoniu: lucrurile sau drepturile asupra lor?::Drepturile (și datoriile) evaluabile în bani, nu lucrurile (p. 3).
+Prin ce diferă sensul juridic al patrimoniului de cel economic?::Cel juridic cuprinde și datoriile (patrimoniul poate fi nul sau negativ) și bunurile viitoare (pp. 2–3).
+Simplul posesor al unui imobil are imobilul în patrimoniu?::Nu. Posesorul de bună-credință are însă în patrimoniu dreptul asupra fructelor culese (p. 4).
+Pentru ce a fost criticată teoria personalistă?::Pentru că asimilează persoana cu personalitatea juridică (capacitatea de folosință); patrimoniul nu se confundă cu capacitatea (p. 7).
+Patrimoniul unei persoane juridice: emanație sau atribut?::Atribut și condiție de existență; nu e riguros exact „emanație" (p. 9).
+Societatea simplă are patrimoniu propriu?::Nu. Aporturile devin coproprietatea asociaților (afară de convenția expresă de folosință), iar cotele sunt mase de afectațiune în patrimoniul fiecărui asociat (p. 8).
+Ce înseamnă „unic, dar nu unitar"?::Teoria modernă: o persoană are un singur patrimoniu, care poate fi împărțit în mase cu afectațiune și regim distinct (pp. 11, 19).
+De ce turma e o excepție printre universalitățile de fapt?::Se menține întreagă pe cale naturală (reproducere), nu prin subrogație (p. 12).
+Unde se produce înlocuirea mărfurilor din fondul de comerț?::La nivelul patrimoniului comerciantului (universalitatea juridică), nu al fondului (p. 12).
+Fungibilitate vs subrogație reală?::Fungibilitatea = aptitudinea de a fi înlocuit; subrogația = procedeul de înlocuire (pp. 14–15).
+De ce nu operează subrogația la donație?::Pentru că nu intră nimic în locul bunului donat (sau nu iese nimic în schimbul celui primit) (p. 16).
+Când operează subrogația reală cu titlu particular?::Doar unde legea o prevede expres, caz cu caz; e regulă la garanțiile reale (p. 17).
+De câte ori operează subrogația cu titlu particular?::O singură dată; bunul nou nu mai e înlocuit la rândul lui cu titlu particular (p. 19).
