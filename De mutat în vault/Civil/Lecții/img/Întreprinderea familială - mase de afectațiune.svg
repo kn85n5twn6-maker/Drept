@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="460" viewBox="0 0 920 460" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="920" height="460" fill="#ffffff"/>
+  <text x="460" y="36" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2937">Întreprinderea familială „Pensiunea Pop”: câte patrimonii există?</text>
+  <text x="460" y="62" text-anchor="middle" font-size="14" fill="#6b7280">Întreprinderea NU e persoană (înregistrarea nu îi dă personalitate juridică), deci nu are patrimoniu propriu</text>
+
+  <!-- trei patrimonii -->
+  <g>
+    <rect x="40" y="90" width="260" height="250" rx="14" fill="#f9fafb" stroke="#9ca3af" stroke-width="2"/>
+    <text x="170" y="120" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937">Patrimoniul Ioanei</text>
+    <text x="170" y="160" text-anchor="middle" font-size="14" fill="#4b5563">bunurile ei personale,</text>
+    <text x="170" y="180" text-anchor="middle" font-size="14" fill="#4b5563">datoriile ei personale</text>
+    <rect x="60" y="222" width="220" height="96" rx="10" fill="#eef2ff" stroke="#6366f1" stroke-width="2"/>
+    <text x="170" y="248" text-anchor="middle" font-size="13" font-weight="700" fill="#4338ca">MASĂ DE AFECTAȚIUNE</text>
+    <text x="170" y="272" text-anchor="middle" font-size="14" fill="#1f2937">cota ei din tractor</text>
+    <text x="170" y="294" text-anchor="middle" font-size="14" fill="#1f2937">+ din bunurile pensiunii</text>
+  </g>
+  <g>
+    <rect x="330" y="90" width="260" height="250" rx="14" fill="#f9fafb" stroke="#9ca3af" stroke-width="2"/>
+    <text x="460" y="120" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937">Patrimoniul lui Mircea</text>
+    <text x="460" y="160" text-anchor="middle" font-size="14" fill="#4b5563">bunurile lui personale,</text>
+    <text x="460" y="180" text-anchor="middle" font-size="14" fill="#4b5563">datoriile lui personale</text>
+    <rect x="350" y="222" width="220" height="96" rx="10" fill="#eef2ff" stroke="#6366f1" stroke-width="2"/>
+    <text x="460" y="248" text-anchor="middle" font-size="13" font-weight="700" fill="#4338ca">MASĂ DE AFECTAȚIUNE</text>
+    <text x="460" y="272" text-anchor="middle" font-size="14" fill="#1f2937">cota lui din tractor</text>
+    <text x="460" y="294" text-anchor="middle" font-size="14" fill="#1f2937">+ din bunurile pensiunii</text>
+  </g>
+  <g>
+    <rect x="620" y="90" width="260" height="250" rx="14" fill="#f9fafb" stroke="#9ca3af" stroke-width="2"/>
+    <text x="750" y="120" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937">Patrimoniul lui Dan</text>
+    <text x="750" y="160" text-anchor="middle" font-size="14" fill="#4b5563">bunurile lui personale,</text>
+    <text x="750" y="180" text-anchor="middle" font-size="14" fill="#4b5563">datoriile lui personale</text>
+    <rect x="640" y="222" width="220" height="96" rx="10" fill="#eef2ff" stroke="#6366f1" stroke-width="2"/>
+    <text x="750" y="248" text-anchor="middle" font-size="13" font-weight="700" fill="#4338ca">MASĂ DE AFECTAȚIUNE</text>
+    <text x="750" y="272" text-anchor="middle" font-size="14" fill="#1f2937">cota lui din tractor</text>
+    <text x="750" y="294" text-anchor="middle" font-size="14" fill="#1f2937">+ din bunurile pensiunii</text>
+  </g>
+
+  <!-- conturul fictiv -->
+  <rect x="50" y="212" width="820" height="116" rx="14" fill="none" stroke="#f59e0b" stroke-width="3" stroke-dasharray="10 8"/>
+  <rect x="290" y="352" width="340" height="30" rx="8" fill="#fffbeb" stroke="#f59e0b" stroke-width="2"/>
+  <text x="460" y="373" text-anchor="middle" font-size="14" font-weight="700" fill="#b45309">„patrimoniul întreprinderii” = unic doar FICTIV</text>
+
+  <line x1="40" y1="402" x2="880" y2="402" stroke="#e5e7eb" stroke-width="2"/>
+  <text x="460" y="428" text-anchor="middle" font-size="15" fill="#1f2937">🎯 În realitate: suma maselor de afectațiune, câte una în patrimoniul fiecărui membru (Sferdian, p. 9)</text>
+  <text x="460" y="450" text-anchor="middle" font-size="12" fill="#6b7280">Linia punctată portocalie arată ce pare a fi un singur patrimoniu; casetele gri sunt patrimoniile reale</text>
+</svg>
