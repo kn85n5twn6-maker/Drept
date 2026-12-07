@@ -49,3 +49,6 @@ tags: [jurnal]
 - **Schimbare de metodă** (la cererea utilizatorului, după cercetare): `00 Index/Metoda de învățare.md` + `CLAUDE.md` (protocol de tutore). O idee pe mesaj, ghicire înainte, poveste → regulă → de ce → verificare, indiciu înainte de răspuns, repetare distanțată (🟢 = corect în 3 sesiuni).
 - **Capitolul refăcut** în 10 micro-lecții: `Civil/Lecții/Cap. I Patrimoniul - micro-lecții (manual pp. 1-19).md` (cu grilele amestecate + cheie pliată la final).
 - **În chat:** parcurgem micro-lecțiile pe rând, începând cu L5 (societatea simplă), apoi L0→L9.
+- **Prompt suggestions** (chenarul de deasupra căsuței, care ghicea răspunsurile): dezactivate în `.claude/settings.json`. Efectul în aplicație e nesigur; utilizatorul le poate opri și din setările aplicației, dacă opțiunea există.
+- **L1–L3 făcute în chat** (+ societatea simplă din L5). Verificarea L3 (Cosmin, garaj, rea- vs bună-credință, sold) e corectă, inclusiv sensul juridic vs economic, fără indiciu. Tangenta „cine ce răspundere are la vânzarea bunului altuia” e notată în `De clarificat`.
+- **Urmează:** L4 (teoria personalistă), restul L5, L6–L9, grilele amestecate; apoi Tema 2 (drepturile patrimoniale), pentru care trebuie pozele din manual.
