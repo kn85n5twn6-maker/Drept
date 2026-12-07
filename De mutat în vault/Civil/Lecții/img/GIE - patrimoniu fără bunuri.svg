@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="440" viewBox="0 0 920 440" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="920" height="440" fill="#ffffff"/>
+  <text x="460" y="38" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2937">Patrimoniul GIE „TransVest” (înființat fără capital social)</text>
+  <text x="460" y="64" text-anchor="middle" font-size="14" fill="#6b7280">Trei firme de transport · grupul nu are în proprietate niciun lucru: bani, camioane, clădiri</text>
+
+  <!-- coloana 1 -->
+  <text x="160" y="104" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2937">Ziua 1 · înființarea</text>
+  <rect x="40" y="118" width="240" height="92" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="56" y="142" font-size="13" font-weight="700" fill="#047857">ACTIV</text>
+  <text x="160" y="182" text-anchor="middle" font-size="15" fill="#6b7280">nimic</text>
+  <rect x="40" y="222" width="240" height="92" rx="10" fill="#fef2f2" stroke="#ef4444" stroke-width="2"/>
+  <text x="56" y="246" font-size="13" font-weight="700" fill="#b91c1c">PASIV</text>
+  <text x="160" y="286" text-anchor="middle" font-size="15" fill="#6b7280">nimic</text>
+  <text x="160" y="342" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">patrimoniu gol, dar există</text>
+
+  <!-- coloana 2 -->
+  <text x="460" y="104" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2937">Ziua 10 · închiriază un depozit</text>
+  <rect x="340" y="118" width="240" height="92" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="356" y="142" font-size="13" font-weight="700" fill="#047857">ACTIV</text>
+  <text x="460" y="182" text-anchor="middle" font-size="15" fill="#6b7280">nimic</text>
+  <rect x="340" y="222" width="240" height="92" rx="10" fill="#fef2f2" stroke="#ef4444" stroke-width="2"/>
+  <text x="356" y="246" font-size="13" font-weight="700" fill="#b91c1c">PASIV</text>
+  <text x="460" y="276" text-anchor="middle" font-size="15" fill="#1f2937">datorie: chiria</text>
+  <text x="460" y="298" text-anchor="middle" font-size="15" font-weight="700" fill="#b91c1c">3.000 lei</text>
+  <text x="460" y="342" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">are deja o datorie a lui</text>
+
+  <!-- coloana 3 -->
+  <text x="760" y="104" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2937">Ziua 20 · factură către un client</text>
+  <rect x="640" y="118" width="240" height="92" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="656" y="142" font-size="13" font-weight="700" fill="#047857">ACTIV</text>
+  <text x="760" y="172" text-anchor="middle" font-size="15" fill="#1f2937">creanță: are de încasat</text>
+  <text x="760" y="194" text-anchor="middle" font-size="15" font-weight="700" fill="#047857">5.000 lei</text>
+  <rect x="640" y="222" width="240" height="92" rx="10" fill="#fef2f2" stroke="#ef4444" stroke-width="2"/>
+  <text x="656" y="246" font-size="13" font-weight="700" fill="#b91c1c">PASIV</text>
+  <text x="760" y="276" text-anchor="middle" font-size="15" fill="#1f2937">datorie: chiria</text>
+  <text x="760" y="298" text-anchor="middle" font-size="15" font-weight="700" fill="#b91c1c">3.000 lei</text>
+  <text x="760" y="342" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">drepturi și datorii, zero lucruri</text>
+
+  <line x1="40" y1="368" x2="880" y2="368" stroke="#e5e7eb" stroke-width="2"/>
+  <text x="460" y="396" text-anchor="middle" font-size="15" fill="#1f2937">🎯 Patrimoniul = drepturile și datoriile evaluabile în bani, nu lucrurile deținute.</text>
+  <text x="460" y="420" text-anchor="middle" font-size="13" fill="#6b7280">Manual Sferdian, pp. 8–9 · exemplul cu cifre e construit pentru explicație</text>
+</svg>
