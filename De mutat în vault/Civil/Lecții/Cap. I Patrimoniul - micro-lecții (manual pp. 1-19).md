@@ -164,6 +164,28 @@ Cum se citește tabelul: fiecare rând e o consecință a ideii „patrimoniul �
 
 ---
 
+### Grile de examen L1–L4 (date în chat pe 07.12)
+*Una sau mai multe variante corecte. La fiecare variantă falsă, scrie cuvântul sau cifra care o face falsă.*
+
+**G1.** Potrivit teoriei personaliste, așa cum o prezintă autoarea:
+a) patrimoniul se dobândește odată cu primul drept evaluabil în bani al persoanei;
+b) o persoană își poate înstrăina între vii patrimoniul, dacă dobânditorul preia și pasivul;
+c) la moartea titularului, patrimoniul se transmite cu titlu universal atunci când doi moștenitori primesc fiecare câte o jumătate.
+
+**G2.**
+a) În sens economic, cine are active de 50.000 lei și datorii de 70.000 lei are un patrimoniu negativ.
+b) În sens juridic, bunurile pe care persoana le va dobândi în viitor intră în patrimoniu.
+c) Autoarea critică teoria personalistă pentru că aceasta confundă patrimoniul cu capacitatea de exercițiu.
+
+**G3.** Mihnea e proprietarul unui apartament de 300.000 lei și a constituit asupra lui, în favoarea Elenei, un uzufruct evaluat la 100.000 lei. Tot Mihnea stăpânește cu bună-credință un teren al lui Sorin, de pe care a cules o recoltă de 20.000 lei.
+a) În patrimoniul lui Mihnea, apartamentul figurează cu 300.000 lei, iar recolta cu 20.000 lei.
+b) În patrimoniul Elenei intră dreptul de uzufruct, cu valoarea de 100.000 lei.
+c) Terenul lui Sorin nu intră în patrimoniul lui Mihnea, dar dreptul asupra recoltei culese intră.
+
+*Răspunsurile le verifici în chat, după ce răspunzi.*
+
+---
+
 ## L5 · Cine are patrimoniu? Nuanțele (pp. 7–9)
 
 > [!question] Ghicește întâi
