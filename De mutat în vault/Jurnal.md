@@ -53,3 +53,4 @@ tags: [jurnal]
 - **L1–L3 făcute în chat** (+ societatea simplă din L5). Verificarea L3 (Cosmin, garaj, rea- vs bună-credință, sold) e corectă, inclusiv sensul juridic vs economic, fără indiciu. Tangenta „cine ce răspundere are la vânzarea bunului altuia” e notată în `De clarificat`.
 - **Urmează:** L4 (teoria personalistă), restul L5, L6–L9, grilele amestecate; apoi Tema 2 (drepturile patrimoniale), pentru care trebuie pozele din manual.
 - **Confirmat (07.12):** după reluarea sesiunii, chenarul cu sugestia nu mai apare. Setarea din `.claude/settings.json` funcționează.
+- **Progres (07.12, seara):** L1–L6 parcurse în chat (pp. 1–11, ≈ 60% din poze). Am verificat ce s-a predat față de poze; corecturile sunt în `Civil/Lecții/Corecturi și verificare 07.12.md`. Urmează L7–L9 (pp. 12–19).

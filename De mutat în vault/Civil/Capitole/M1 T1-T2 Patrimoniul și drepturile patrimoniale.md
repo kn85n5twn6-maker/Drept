@@ -16,7 +16,7 @@ status: 🟡 draft (05.12.2026) — de comparat cu manualul Sferdian (pagini de 
 - **Universalitate juridică:** (a) activ + pasiv; (b) există prin lege; (c) elemente fungibile; (d) există independent de variația elementelor, prin subrogație reală universală. **Universalitatea de fapt:** doar bunuri, destinație comună stabilită prin voință sau lege.
 - **Fungibilitate:** strictă (bunuri de același gen, înlocuibile la executarea unei obligații) vs largă (valoarea pecuniară comună a tuturor elementelor patrimoniului) → temeiul subrogației reale universale.
 - **Subrogația reală:** un bun ia locul altuia și preia regimul lui juridic. Generală (universală / cu titlu universal) — automată; cu titlu particular — doar unde legea prevede (regulă în materia garanțiilor reale).
-- **Teoria modernă (Codul civil):** patrimoniu **unic, dar divizibil**; patrimonii de afectațiune numai prevăzute de lege (fiduciare, profesionale, altele prevăzute de lege); transferul intrapatrimonial **nu e înstrăinare**, nu poate prejudicia creditorii fiecărei mase; la imobile: formă autentică + carte funciară pentru opozabilitate.
+- **Teoria modernă (Codul civil):** patrimoniu „**unic, dar nu este indivizibil**” (formularea suportului); patrimonii de afectațiune numai prevăzute de lege (fiduciare, profesionale, altele prevăzute de lege); transferul intrapatrimonial **nu e înstrăinare**, nu poate prejudicia creditorii fiecărei mase; la imobile: formă autentică + carte funciară pentru opozabilitate.
 
 ## Tema 2. Drepturile patrimoniale
 | | Drept real | Drept de creanță |
@@ -34,7 +34,7 @@ status: 🟡 draft (05.12.2026) — de comparat cu manualul Sferdian (pagini de 
 
 ## Capcane
 - ⚠️ Lucrurile nu intră în patrimoniu; drepturile intră.
-- ⚠️ „Unic și indivizibil” = teoria clasică; Codul civil: „unic, dar divizibil”.
+- ⚠️ „Unic și indivizibil” = teoria clasică; suportul: „unic, dar nu este indivizibil”; manualul: „unic, dar nu și unitar” (p. 11).
 - ⚠️ Patrimoniu de afectațiune: numai când legea îl prevede.
 - ⚠️ Transferul între mase nu e înstrăinare.
 - ⚠️ Preferința nu e criteriu sigur; urmărirea este.
@@ -44,7 +44,7 @@ status: 🟡 draft (05.12.2026) — de comparat cu manualul Sferdian (pagini de 
 ## Flashcards
 Ce intră în patrimoniu: lucrurile sau drepturile?::Drepturile (și obligațiile) evaluabile în bani, nu lucrurile ca atare.
 Care sunt cele patru consecințe ale teoriei personaliste?::Numai persoanele au patrimoniu; orice persoană are unul; doar unul; e inalienabil.
-Ce caracterizează patrimoniul în concepția Codului civil actual?::Este unic, dar divizibil în mase patrimoniale, doar în cazurile prevăzute de lege.
+Ce caracterizează patrimoniul în concepția Codului civil actual?::Este unic, dar nu indivizibil (suportul) / nu unitar (manualul): se poate împărți în mase patrimoniale, doar în cazurile prevăzute de lege.
 Prin ce se deosebește universalitatea juridică de cea de fapt?::Are activ și pasiv și există prin lege; universalitatea de fapt are doar bunuri și există prin voința titularului (sau lege).
 Ce prerogativă deosebește cu adevărat drepturile reale de cele de creanță?::Urmărirea.
 Propter rem: pe cine poate urmări creditorul după înstrăinarea bunului?::Doar pe deținătorul actual; vechiul proprietar e complet liberat.

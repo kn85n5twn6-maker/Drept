@@ -151,10 +151,10 @@ Cum se citește tabelul: fiecare rând e o consecință a ideii „patrimoniul �
 - **universal**, când un singur moștenitor ia tot patrimoniul;
 - **cu titlu universal**, când doi sau mai mulți moștenitori iau fiecare o fracțiune (½, ⅓...).
 
-**Critica (p. 7).**
-- Teoria confundă patrimoniul cu **capacitatea de folosință**, adică aptitudinea de a avea drepturi și obligații.
+**Critica (p. 7), formulată în doctrină și redată de autoare.**
+- Eroarea teoriei: asimilează persoana cu personalitatea juridică, adică cu **capacitatea de folosință** (aptitudinea de a avea drepturi și obligații).
 - *Exemplu:* un nou-născut are capacitate de folosință, adică **poate** fi proprietar. Aceea e aptitudinea. Patrimoniul lui e **ce are efectiv**.
-- Autoarea, după V. Stoica: capacitatea e mijlocul prin care se formează patrimoniul, iar patrimoniul e rezultatul.
+- După V. Stoica (citat la p. 7): patrimoniul nu se confundă cu capacitatea civilă de folosință **sau de exercițiu**; capacitatea e mijlocul prin care patrimoniul se formează, iar patrimoniul e rezultatul.
 
 ⚠️ **Capcană:** „omul își dobândește patrimoniul prin primul act juridic" → **fals**. Îl are *ipso jure*.
 
@@ -175,7 +175,9 @@ c) la moartea titularului, patrimoniul se transmite cu titlu universal atunci c�
 **G2.**
 a) În sens economic, cine are active de 50.000 lei și datorii de 70.000 lei are un patrimoniu negativ.
 b) În sens juridic, bunurile pe care persoana le va dobândi în viitor intră în patrimoniu.
-c) Autoarea critică teoria personalistă pentru că aceasta confundă patrimoniul cu capacitatea de exercițiu.
+c) Potrivit teoriei personaliste, o persoană poate avea, pe lângă patrimoniul general, un patrimoniu afectat exercitării unei profesii.
+
+*(Corectură 07.12: varianta veche G2 c, despre „capacitatea de exercițiu”, era ambiguă, pentru că la p. 7 Stoica pomenește ambele capacități. A fost înlocuită.)*
 
 **G3.** Mihnea e proprietarul unui apartament de 300.000 lei și a constituit asupra lui, în favoarea Elenei, un uzufruct evaluat la 100.000 lei. Tot Mihnea stăpânește cu bună-credință un teren al lui Sorin, de pe care a cules o recoltă de 20.000 lei.
 a) În patrimoniul lui Mihnea, apartamentul figurează cu 300.000 lei, iar recolta cu 20.000 lei.
