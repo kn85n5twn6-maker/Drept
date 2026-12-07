@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="470" viewBox="0 0 920 470" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+  <defs><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+  <rect width="920" height="470" fill="#ffffff"/>
+  <text x="460" y="36" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2937">Bogdan vinde 100 de cărți din bibliotecă, cu 2.000 lei</text>
+  <text x="460" y="62" text-anchor="middle" font-size="14" fill="#6b7280">Biblioteca = universalitate DE FAPT · Patrimoniul = universalitate JURIDICĂ</text>
+
+  <!-- INAINTE -->
+  <text x="225" y="100" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937">ÎNAINTE</text>
+  <rect x="40" y="114" width="370" height="230" rx="14" fill="#f9fafb" stroke="#9ca3af" stroke-width="2"/>
+  <text x="58" y="140" font-size="14" font-weight="700" fill="#374151">PATRIMONIUL LUI BOGDAN</text>
+  <rect x="60" y="156" width="330" height="76" rx="10" fill="#fff7ed" stroke="#f97316" stroke-width="2"/>
+  <text x="76" y="180" font-size="13" font-weight="700" fill="#c2410c">BIBLIOTECA</text>
+  <text x="225" y="212" text-anchor="middle" font-size="18" font-weight="700" fill="#1f2937">300 de cărți</text>
+  <text x="76" y="268" font-size="15" fill="#1f2937">+ dreptul asupra apartamentului</text>
+  <text x="76" y="296" font-size="15" fill="#1f2937">+ alte drepturi, datorii</text>
+  <text x="76" y="324" font-size="15" fill="#6b7280">bani din vânzare: 0 lei</text>
+
+  <line x1="425" y1="229" x2="495" y2="229" stroke="#6b7280" stroke-width="3" marker-end="url(#ar)"/>
+
+  <!-- DUPA -->
+  <text x="695" y="100" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937">DUPĂ</text>
+  <rect x="510" y="114" width="370" height="230" rx="14" fill="#f9fafb" stroke="#9ca3af" stroke-width="2"/>
+  <text x="528" y="140" font-size="14" font-weight="700" fill="#374151">PATRIMONIUL LUI BOGDAN</text>
+  <rect x="530" y="156" width="330" height="76" rx="10" fill="#fff7ed" stroke="#f97316" stroke-width="2"/>
+  <text x="546" y="180" font-size="13" font-weight="700" fill="#c2410c">BIBLIOTECA</text>
+  <text x="695" y="212" text-anchor="middle" font-size="18" font-weight="700" fill="#1f2937">200 de cărți ↓</text>
+  <text x="546" y="268" font-size="15" fill="#1f2937">+ dreptul asupra apartamentului</text>
+  <text x="546" y="296" font-size="15" fill="#1f2937">+ alte drepturi, datorii</text>
+  <rect x="540" y="306" width="310" height="28" rx="7" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="695" y="325" text-anchor="middle" font-size="15" font-weight="700" fill="#047857">+ 2.000 lei (iau locul cărților)</text>
+
+  <!-- concluzii -->
+  <rect x="40" y="362" width="410" height="52" rx="10" fill="#fff7ed" stroke="#f97316" stroke-width="1.5"/>
+  <text x="245" y="384" text-anchor="middle" font-size="14" fill="#9a3412">Biblioteca SE MICȘOREAZĂ: în ea nu intră</text>
+  <text x="245" y="404" text-anchor="middle" font-size="14" fill="#9a3412">nimic în locul cărților vândute</text>
+  <rect x="470" y="362" width="410" height="52" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5"/>
+  <text x="675" y="384" text-anchor="middle" font-size="14" fill="#065f46">Patrimoniul NU pierde valoare: banii iau</text>
+  <text x="675" y="404" text-anchor="middle" font-size="14" fill="#065f46">locul cărților (subrogație, la nivelul patrimoniului)</text>
+
+  <text x="460" y="444" text-anchor="middle" font-size="15" fill="#1f2937">🎯 Înlocuirea se face în patrimoniu, nu în bibliotecă (Sferdian, pp. 12–13)</text>
+  <text x="460" y="464" text-anchor="middle" font-size="12" fill="#6b7280">Cifrele sunt inventate pentru explicație</text>
+</svg>

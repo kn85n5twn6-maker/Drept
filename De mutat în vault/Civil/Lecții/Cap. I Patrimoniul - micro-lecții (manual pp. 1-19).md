@@ -297,12 +297,23 @@ Citește întotdeauna despre ce teorie întreabă grila.
 - **Turma.** 20 de oi mor și se nasc 30 de miei, așa că turma continuă. Explicația e biologia (se menține **pe cale naturală**), nu vreun mecanism juridic.
 - **Fondul de comerț** (mărfurile, utilajele și clientela unui magazin). Magazinul vinde televizoare și cumpără altele. Înlocuirea se face la nivelul **patrimoniului comerciantului**, nu al fondului.
 
+```mermaid
+flowchart TB
+  P["PATRIMONIUL: universalitate JURIDICĂ (activ + pasiv, prin lege)"]
+  A["ACTIV"]
+  D["PASIV: creditul bancar"]
+  X["apartamentul"]
+  C["500 lei de primit"]
+  B["BIBLIOTECA: universalitate DE FAPT (doar activ)"]
+  P --> A
+  P --> D
+  A --> X
+  A --> C
+  A --> B
 ```
-PATRIMONIUL (universalitate JURIDICĂ: activ + pasiv, prin LEGE)
-├─ ACTIV: apartamentul, 500 lei de primit,
-│         BIBLIOTECA (universalitate DE FAPT: doar activ, prin VOINȚA ta)
-└─ PASIV: creditul bancar
-```
+🎯 Biblioteca e o parte din activul patrimoniului; invers nu se poate (p. 13).
+
+![[Biblioteca vs patrimoniu - vânzare.svg]]
 Cum se citește schema: biblioteca e o **parte** a patrimoniului. Invers nu se poate: o universalitate juridică nu intră niciodată într-una de fapt (p. 13).
 
 **De ce.** Biblioteca există pentru că **tu** decizi că acele cărți sunt un întreg. Patrimoniul nu depinde de voința ta: nu îl ai pentru că vrei și nu îl pierzi vânzând tot (p. 13).
@@ -310,6 +321,17 @@ Cum se citește schema: biblioteca e o **parte** a patrimoniului. Invers nu se p
 **✅ Verificare (răspunzi tu, fără să te uiți înapoi):** Răspunde acum la întrebarea de pornire.
 
 *Răspunsul îl verifici în chat, după ce răspunzi.*
+
+
+### Grilă de examen L7 (dată în chat pe 07.12)
+
+Irina are o colecție de 50 de tablouri, pe care o tratează ca un întreg. Ca să cumpere ultimele tablouri, a luat un credit bancar de 30.000 lei. Identificați afirmația sau afirmațiile **FALSE**:
+
+a) Creditul de 30.000 lei face parte din colecție, deoarece a fost contractat pentru achiziția tablourilor.
+b) Dacă Irina donează 10 tablouri unei nepoate, colecția continuă să existe, iar valoarea patrimoniului Irinei scade.
+c) Colecția Irinei este o universalitate juridică, întrucât bunurile care o compun au o destinație comună.
+
+*Cheia nu stă aici: o primești în chat, după ce răspunzi.*
 
 ---
 
