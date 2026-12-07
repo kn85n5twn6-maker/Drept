@@ -26,3 +26,9 @@ materie: Drept civil. Drepturile reale
 - **Ce e sigur.** Manualul (Sferdian, pp. 12–13) dă un singur exemplu de universalitate juridică: patrimoniul. Universalitatea juridică există numai în temeiul legii, așa că Irina nu poate transforma prin voința ei colecția de tablouri într-o universalitate juridică.
 - **Ce spune suportul.** Subrogația reală generală se produce „la nivelul universalității juridice care este patrimoniul (subrogația reală universală) sau la nivelul maselor patrimoniale (subrogație reală cu titlu universal)”. Masele de afectațiune (fiduciară, profesională etc., art. 31 alin. (3) C. civ.) există doar dacă le prevede legea.
 - **De verificat la curs/seminar.** Suportul nu le numește expres „universalități juridice”. Întreabă dacă profesorul le califică așa, înainte să folosești formula la examen.
+
+## Plata înainte de termen: se poate cere înapoi? (07.12, tangentă din grila L8)
+- **Textul.** Art. 1414 C. civ., „Efectul termenului suspensiv”, citit pe legeaz.net (de verificat pe legislatie.just.ro): „Ceea ce este datorat cu termen nu se poate cere înainte de împlinirea acestuia, dar ceea ce s-a executat de bunăvoie şi în cunoştinţă de cauză înainte de împlinirea termenului nu este supus restituirii.”
+- **Exemplu.** Mara datorează porumbul în octombrie. Dacă îl dă în iunie, de bunăvoie și știind că avea timp până în octombrie, nu îl mai poate cere înapoi.
+- **Discutabil.** Dacă a plătit din eroare (de pildă, credea că termenul era iunie)? O lectură *a contrario* a textului („de bunăvoie și în cunoștință de cauză”) ar permite restituirea. Pe legeaz.net apar însă adnotări contradictorii: una spune că nici plata din eroare nu se restituie, alta spune că se restituie. De întrebat la Obligații, nu folosi la examen până nu verifici.
+- Sursa: https://legeaz.net/noul-cod-civil/art-1414-efectul-termenului-suspensiv-termenul
