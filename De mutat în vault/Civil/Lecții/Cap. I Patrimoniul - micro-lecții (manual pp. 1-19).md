@@ -392,6 +392,19 @@ c) Mara îi poate da lui Radu, fără acordul lui, contravaloarea porumbului în
 *Cheia nu stă aici: o primești în chat, după ce răspunzi.*
 
 
+### Tabel: tipurile de subrogație reală (cerut în chat pe 10.12)
+
+Tabelul se citește pe rânduri, de la întregul cel mai mare (patrimoniul) la cel mai mic (un singur bun).
+
+| Tip | Categoria | Unde se face înlocuirea | Ce primește bunul nou | Exemplu |
+|---|---|---|---|---|
+| Universală | generală | În tot patrimoniul, când nu e împărțit în mase | Calitatea de bun al patrimoniului (p. 15) | Andrei: mașina, apoi banii, apoi motocicleta |
+| Cu titlu universal | generală | Într-o masă din patrimoniu (de ex. bunurile proprii ale unui soț) | Regimul juridic al masei (p. 16) | Cristina: apartamentul moștenit, apoi casa |
+| Cu titlu particular | particulară | La un bun anume, care are un regim special (de ex. e ipotecat) | Regimul particular al bunului înlocuit (suportul de curs) | L9 |
+
+- **Diferența de funcționare (p. 17).** Subrogația universală operează automat, datorită fungibilității în sens larg. Cea cu titlu particular are nevoie de un text de lege expres pentru fiecare caz.
+- **Altceva: subrogația personală.** O persoană ia locul alteia; de exemplu, cine plătește datoria altuia ia locul creditorului. Se studiază la Obligații (art. 1593 și urm. C. civ., de verificat).
+
 ### Grilă de examen L8 · partea a doua (dată în chat pe 10.12)
 
 Dorin și Alina sunt căsătoriți. Dorin a moștenit de la bunicul lui un teren. În timpul căsătoriei, îl vinde cu 80.000 lei și cumpără cu banii un autoturism. Tot în timpul căsătoriei, Alina primește de la mama ei, prin donație, un apartament. Identificați afirmația sau afirmațiile **FALSE**:
