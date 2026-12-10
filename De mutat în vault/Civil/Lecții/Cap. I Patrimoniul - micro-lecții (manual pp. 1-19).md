@@ -415,6 +415,26 @@ c) Înlocuirea terenului cu autoturismul este o subrogație reală universală, 
 
 *Cheia nu stă aici: o primești în chat, după ce răspunzi.*
 
+
+### Set de grile L8 · subrogația generală (cerut în chat pe 10.12)
+
+**Grila 1.** Identificați afirmația sau afirmațiile **CORECTE**:
+a) Subrogația reală cu titlu universal operează la nivelul unei mase patrimoniale, iar subrogația reală universală, la nivelul patrimoniului nedivizat.
+b) Subrogația reală cu titlu particular operează automat, ca și subrogația reală universală, întrucât se întemeiază pe fungibilitatea în sens larg a bunurilor.
+c) Ori de câte ori un bun intră în patrimoniu sau iese din acesta, se produce o subrogație reală generală.
+
+**Grila 2.** Sorin nu e căsătorit și nu are nicio masă de bunuri separată. El vinde un ceas cu 5.000 lei și cu banii cumpără o bicicletă. Apoi îi donează vărului său un televizor. Identificați afirmația sau afirmațiile **FALSE**:
+a) Bicicleta ia locul ceasului în patrimoniul lui Sorin, prin subrogație reală universală.
+b) Prin donarea televizorului se produce o subrogație reală universală, deoarece un bun iese din patrimoniul lui Sorin.
+c) Bicicleta poate lua locul ceasului pentru că cele două bunuri sunt fungibile în sens strict.
+
+**Grila 3.** Mihai și Ioana sunt căsătoriți. Ioana a moștenit niște bijuterii, le vinde și cu banii cumpără un teren. Identificați afirmația sau afirmațiile **CORECTE**:
+a) Terenul intră în masa bunurilor proprii ale Ioanei, deși a fost cumpărat în timpul căsătoriei.
+b) Înlocuirea bijuteriilor cu terenul asigură direct permanența patrimoniului Ioanei, fără să treacă prin vreo masă patrimonială.
+c) Prin subrogație, terenul primește o calitate pe care natura lui nu i-o dă, aceea de bun propriu.
+
+*Cheile nu stau aici: le primești în chat, după ce răspunzi.*
+
 ---
 
 ## L9 · Subrogația cu titlu particular (pp. 17–19)

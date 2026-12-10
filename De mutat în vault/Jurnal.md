@@ -60,3 +60,4 @@ tags: [jurnal]
 - **09.12 · Sesiune nouă.** Utilizatorul a pierdut firul după pauză. Am făcut harta Cap. I (L1–L7 gata, L8 pe jumătate), am dat cheia grilei L8 (n-a mai răspuns la indicii) și am pus 3 întrebări de repetare din `Puncte Slabe` (uzufruct, sens economic, întreprinderea familială). Urmează restul L8 (pp. 15–16), apoi L9 (pp. 17–19).
 - **10.12.** Repetarea (Tudor–Lia, uzufruct, întreprinderea familială) e corectă: „abc”, dar fără motive. Am continuat L8 cu subrogația cu titlu universal (p. 16, soți, bunuri proprii); lecția e completată din poză. Am dat grila Dorin–Alina.
 - 10.12 · Grila Dorin–Alina: a marcat doar a (fără motive). A cerut diferența dintre tipurile de subrogație: tabelul e în L8. I-am dat indicii pentru b și c.
+- 10.12 · A cerut alte grile ca să vadă clar diferențele. I-am dat cheia grilei Dorin–Alina și un set de 3 grile L8 (salvate în lecție, fără chei).
