@@ -367,6 +367,11 @@ Cum se citește schema: aceeași înlocuire automată se poate face fie în tot 
 
 **Exemplul pentru „cu titlu universal" (p. 16).** Soțul vinde apartamentul moștenit, care e bun propriu, nu comun. Cu banii cumpără alt apartament. Noul apartament rămâne **bun propriu**, adică intră în aceeași masă.
 
+**Completări verificate pe poză (p. 16, refăcute pe 10.12):**
+- **Două efecte ale subrogației cu titlu universal.** (1) Bunul nou primește o calitate pe care natura lui nu i-o dă, de exemplu aceea de bun propriu. (2) Bunul nou e plasat într-o anumită masă și e supus regimului ei juridic.
+- **Patrimoniu nedivizat vs divizat.** Dacă patrimoniul nu e împărțit în mase, întregul se păstrează **direct**, prin subrogație universală. Dacă e împărțit, se păstrează **indirect**: în fiecare masă are loc o subrogație cu titlu universal.
+- **⚠️ Nuanța autoarei.** S-a spus că afectațiunea e temeiul subrogației, dar autoarea arată că nu e suficientă. Bunurile proprii nu au o afectațiune specifică, cum au cele comune (destinate nevoilor căsniciei). Bunul nou intră în masa bunurilor proprii **tocmai pentru că nu poate intra în masa bunurilor comune**, nefiind afectat sarcinilor și cheltuielilor căsătoriei.
+
 **De ce (p. 16).** Fără subrogație, la fiecare vânzare ar dispărea garanția creditorilor, iar patrimoniul n-ar mai putea fi „garanția comună a creditorilor".
 
 ⚠️ **Capcană: donația (p. 16).** Mihai **donează** mașina, deci nu intră nimic în locul ei. Ana **primește** o casă prin donație, deci nu a ieșit nimic în schimb. În ambele cazuri **nu** există subrogație. Așa se explică de ce activul crește sau scade.
@@ -383,6 +388,17 @@ Mara a împrumutat în aprilie de la Radu 100 kg de porumb, pe care trebuie să 
 a) În octombrie, Mara își poate executa obligația dând 100 kg de porumb din altă recoltă decât cea primită de la Radu.
 b) Radu poate cere, prin executor, vânzarea laptopului, deoarece laptopul și scuterul sunt bunuri fungibile în sens strict.
 c) Mara îi poate da lui Radu, fără acordul lui, contravaloarea porumbului în bani, deoarece în patrimoniu toate bunurile sunt fungibile, având o valoare în bani.
+
+*Cheia nu stă aici: o primești în chat, după ce răspunzi.*
+
+
+### Grilă de examen L8 · partea a doua (dată în chat pe 10.12)
+
+Dorin și Alina sunt căsătoriți. Dorin a moștenit de la bunicul lui un teren. În timpul căsătoriei, îl vinde cu 80.000 lei și cumpără cu banii un autoturism. Tot în timpul căsătoriei, Alina primește de la mama ei, prin donație, un apartament. Identificați afirmația sau afirmațiile **FALSE**:
+
+a) Autoturismul devine bun comun al soților, deoarece a fost cumpărat în timpul căsătoriei.
+b) Apartamentul devine bun propriu al Alinei prin subrogație reală cu titlu universal.
+c) Înlocuirea terenului cu autoturismul este o subrogație reală universală, deoarece are loc în patrimoniul lui Dorin.
 
 *Cheia nu stă aici: o primești în chat, după ce răspunzi.*
 
